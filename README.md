@@ -1,0 +1,1 @@
+# kurmanci_core_ui.json
